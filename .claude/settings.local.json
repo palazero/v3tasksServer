@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run lint)"
+    ],
+    "additionalDirectories": [
+      "D:\\20_Pala\\30.Dev\\v3tasks"
+    ]
+  }
+}
